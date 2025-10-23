@@ -1,0 +1,159 @@
+Perfeito 🍐🍎🍇
+Aqui está um **README.md completo, em português**, totalmente adequado para esse projeto do **Responsive GSAP Slider com Efeito de Onda nos Botões**.
+Inclui badges, instruções detalhadas e uma boa apresentação para publicar no GitHub 👇
+
+---
+
+```markdown
+# 🍓 Fruity — Slider Responsivo com GSAP e Efeito de Onda nos Botões  
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Responsive](https://img.shields.io/badge/Design-Responsivo-blue?style=for-the-badge)
+
+---
+
+## 🌈 Descrição do Projeto  
+
+O **Fruity** é um **slider interativo e responsivo** desenvolvido com **HTML, CSS e JavaScript**, utilizando a poderosa biblioteca **GSAP (GreenSock Animation Platform)** para criar animações suaves e envolventes.  
+
+O projeto apresenta **três seções principais** — Pera, Maçã e Frutas Exóticas — que deslizam horizontalmente com **transições animadas**, **efeitos de movimento** e **botões com ondas pulsantes**.  
+
+Cada slide altera automaticamente as **cores, imagens e elementos visuais**, criando uma experiência fluida e moderna, ideal para **apresentações de produtos, portfólios ou vitrines digitais**.  
+
+---
+
+## 🧩 Tecnologias Utilizadas  
+
+- **HTML5** — estrutura da página  
+- **CSS3** — design responsivo e animações visuais  
+- **JavaScript (ES6)** — controle das transições e lógica de navegação  
+- **[GSAP 3](https://greensock.com/gsap/)** — biblioteca de animações  
+- **Font Awesome** — ícones das setas de navegação  
+
+---
+
+## ⚙️ Funcionalidades  
+
+✅ Slider horizontal com 3 seções: **Pear**, **Apple** e **Exotic**  
+✅ Animações de entrada e saída com **GSAP**  
+✅ Botões com **efeito de onda animada** (CSS Keyframes)  
+✅ Alteração dinâmica de cores e títulos  
+✅ Navegação por **setas laterais** (próximo/anterior)  
+✅ Layout totalmente **responsivo** para telas grandes e dispositivos móveis  
+
+---
+
+## 🖼️ Estrutura de Pastas  
+
+```
+
+📁 Fruity-Slider
+├── index.html
+├── style.css
+├── script.js
+└── 📁 Images
+├── cane.svg
+├── Labels.jpg
+├── pear-one.png
+├── pear-two.png
+├── pear-three.png
+├── pear-four.png
+├── apple-one.png
+├── apple-two.png
+├── apple-three.png
+├── apple-four.png
+├── exotic-one.png
+├── exotic-two.png
+├── exotic-three.png
+└── exotic-four.png
+
+````
+
+---
+
+## 🚀 Como Executar o Projeto  
+
+1. **Clone este repositório**:
+   ```bash
+   git clone https://github.com/seu-usuario/fruity-slider.git
+````
+
+2. **Abra a pasta do projeto**:
+
+   ```bash
+   cd fruity-slider
+   ```
+
+3. **Abra o arquivo `index.html`** diretamente no navegador
+   *(não é necessário servidor local)*
+
+---
+
+## 📱 Responsividade
+
+O layout foi cuidadosamente ajustado com **media queries**, garantindo que todos os elementos — frutas, tipografia e botões — se adaptem perfeitamente a:
+
+* 📱 **Celulares**
+* 💻 **Notebooks**
+* 🖥️ **Monitores widescreen**
+
+---
+
+## 🎨 Animações e Efeitos
+
+* **GSAP Animations:** movimentação contínua e fluida das frutas.
+* **Efeito Wave nos Botões:** pulsação animada com CSS keyframes (`@keyframes wave-apple-effect`, `wave-pear-effect`, `wave-exotic-effect`).
+* **Transição de Cor Dinâmica:** muda automaticamente conforme o slide ativo.
+
+---
+
+## 📦 Dependências Externas
+
+As dependências são importadas via CDN, portanto **não é necessário instalar pacotes**.
+
+* **Font Awesome 6.5.1**
+* **GSAP 3.9.1**
+
+---
+
+## 🧠 Conceitos Envolvidos
+
+* Manipulação do DOM com JavaScript
+* Transições CSS avançadas
+* Animações contínuas com GSAP
+* Responsividade com media queries
+* Controle de estado e lógica condicional para navegação
+
+---
+
+## 🪄 Customização
+
+Você pode facilmente personalizar:
+
+* As **imagens** em `/Images/`
+* As **cores principais** no `:root` do CSS
+* Os **textos dos títulos** no array `h1Texts` do `script.js`
+
+---
+
+## 🧑‍💻 Autor
+
+Desenvolvido por **Alessandra Cardozo** 🌷
+Baseado no projeto original de **@coding.stella** com aprimoramentos de responsividade e estrutura.
+
+---
+
+## 🪪 Licença
+
+Este projeto é de uso **livre para fins educacionais e experimentais**.
+Você pode modificar e reutilizar o código à vontade, desde que mantenha os devidos créditos.
+
+---
+
+✨ *“Design vibrante e movimento suave — porque cada fruta merece seu momento de destaque!”* 🍐🍎🍇
+
+```
+
